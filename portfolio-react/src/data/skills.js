@@ -1,0 +1,62 @@
+export const skillGroups = [
+  {
+    id: 'languages',
+    title: 'Programming Languages',
+    subtitle: 'Core languages for systems, DSA, AI, and smart contracts',
+    items: ['C++', 'C', 'Python', 'Java', 'JavaScript', 'Solidity', 'HTML5', 'CSS3'],
+  },
+  {
+    id: 'ai-data',
+    title: 'AI, RAG & Data Science',
+    subtitle: 'Libraries and frameworks for LLM pipelines and forecasting',
+    items: [
+      'LangChain',
+      'FAISS',
+      'HuggingFace',
+      'Google Gemini',
+      'Pandas',
+      'Plotly',
+      'Statsmodels',
+      'Streamlit',
+    ],
+  },
+  {
+    id: 'web-db',
+    title: 'Web & Databases',
+    subtitle: 'Full-stack interfaces, APIs, and data persistence',
+    items: ['React.js', 'Node.js', 'Express.js', 'REST APIs', 'MySQL', 'MongoDB'],
+  },
+  {
+    id: 'blockchain',
+    title: 'Blockchain & Web3',
+    subtitle: 'Decentralized applications and EVM tooling',
+    items: [
+      'Ethereum',
+      'Smart Contracts',
+      'Hardhat',
+      'Ethers.js',
+      'Web3.js',
+      'MetaMask',
+      'IPFS',
+    ],
+  },
+  {
+    id: 'tools',
+    title: 'Developer Tools & Platforms',
+    subtitle: 'Version control, environments, and XR frameworks',
+    items: ['Git', 'GitHub', 'VS Code', 'Linux', 'Windows', 'A-Frame', 'Three.js', 'AR.js'],
+  },
+  {
+    id: 'learning',
+    title: 'Currently Exploring',
+    subtitle: 'Active focus areas in research and engineering',
+    items: [
+      'Deep Learning',
+      'EEG Neuroinformatics',
+      'Agentic RAG Systems',
+      'Quantitative FinTech',
+      'Data Structures & Algorithms',
+    ],
+    highlight: true,
+  },
+];
